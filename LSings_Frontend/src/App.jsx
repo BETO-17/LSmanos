@@ -35,7 +35,7 @@ function App() {
 
   const API_BASE = import.meta.env.PROD 
     ? 'https://tu-backend.railway.app' 
-    : 'http://localhost:5000'; 
+    : 'http://161.132.54.35:5000'; 
 
   // --- Efecto: monitoreo de modelo ---
   useEffect(() => {
