@@ -15,7 +15,7 @@ function App() {
 
   const API_BASE = import.meta.env.PROD 
       ? 'https://tu-backend.railway.app' 
-      : 'http://161.132.54.35:5000';
+      : 'https://161.132.54.35:5000';
 
   const compressLandmarks = (landmarks) => {
     return landmarks.map(coord => Math.round(coord * 1000) / 1000);

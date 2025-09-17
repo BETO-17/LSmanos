@@ -3,7 +3,7 @@ import api from './api';
 export const getTrainingData = async () => {
   try {
     console.log('🔄 Intentando conectar con el backend...');
-    const API_URL = import.meta.env.VITE_API_URL || 'http://161.132.54.35:5000/api';
+    const API_URL = import.meta.env.VITE_API_URL || 'https://161.132.54.35:5000/api';
     
     const response = await api.get('/training-data');
     
@@ -150,7 +150,7 @@ const formatTimeSince = (date) => {
 
 export const saveTrainingSession = async (sessionData) => {
   try {
-    const API_URL = import.meta.env.VITE_API_URL || 'http://161.132.54.35:5000/api';
+    const API_URL = import.meta.env.VITE_API_URL || 'https://161.132.54.35:5000/api';
     
     const response = await fetch(`${API_URL}/save-data`, {
       method: 'POST',

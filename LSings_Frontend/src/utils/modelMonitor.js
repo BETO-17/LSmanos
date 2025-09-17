@@ -1,7 +1,7 @@
 // src/utils/modelMonitor.js
 const API_URL = import.meta.env.PROD
   ? "https://tu-backend.railway.app"
-  : "http://localhost:5000";
+  : "https://161.132.54.35:5000";
 
 const modelMonitor = {
   updateModel: async () => {
